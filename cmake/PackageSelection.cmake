@@ -79,6 +79,9 @@ set(SWIPL_PACKAGE_LIST_ARCHIVE
 
 set(SWIPL_PACKAGE_LIST_TERM
     libedit)
+if(UNIX)
+  list(APPEND SWIPL_PACKAGE_LIST_TERM readline)
+endif()
 
 set(SWIPL_PACKAGE_LIST_ODBC
     odbc
